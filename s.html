@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>تحليلات وتقارير التكنولوجيا</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: "Tajawal", sans-serif;
+            margin: 0;
+            color: #fff;
+            background: url('pic/c.jfif') no-repeat center center fixed;
+            background-size: cover;
+            overflow-x: hidden;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.7);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .header {
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            opacity: 0;
+            transform: translateY(-50px);
+            animation: fadeInDown 1s forwards;
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0;
+            animation: fadeIn 2s forwards 0.5s;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            width: 100%;
+            z-index: 10;
+        }
+
+        nav a {
+            padding: 12px 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .reports-section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .reports-section h2 {
+            font-size: 26px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .report-article {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .report-article h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .report-article p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 12px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            margin-top: 40px;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="header">
+    <h1>تحليلات وتقارير التكنولوجيا</h1>
+    <p>أحدث التحليلات حول التكنولوجيا والإنترنت وتأثيرها على حياتنا.</p>
+</div>
+<nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="analyses.html">تحليلات</a>
+    <a href="trends.html">اتجاهات التكنولوجيا</a>
+    <a href="more.html">الذكاء الاصطناعي</a>
+    <a href="more1.html">الأمن السيبراني</a>
+    <a href="contact.html">اتصل بنا</a>
+</nav>
+
+<div class="reports-section">
+    <h2 class="animate-on-scroll">أحدث التحليلات والتقارير</h2>
+
+    <div class="report-article animate-on-scroll">
+        <h3>مستقبل الذكاء الاصطناعي في عالم الأعمال</h3>
+        <p>الذكاء الاصطناعي يغير طريقة عمل الشركات، بدءًا من تحسين الكفاءة التشغيلية وصولًا إلى تطوير المنتجات والخدمات...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>الأمن السيبراني: كيف يمكن حماية البيانات في العصر الرقمي؟</h3>
+        <p>مع زيادة الهجمات السيبرانية، تزداد أهمية تأمين المعلومات واتخاذ تدابير قوية لحماية البيانات الشخصية والمؤسسية...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>إنترنت الأشياء: كيف يغير حياتنا اليومية؟</h3>
+        <p>مع توسع تقنيات إنترنت الأشياء، أصبحت الأجهزة الذكية أكثر تفاعلًا، مما يفتح الباب لمزيد من التطورات المستقبلية...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>الروبوتات الذكية: هل ستستبدل البشر في المستقبل؟</h3>
+        <p>التطور في مجال الروبوتات الذكية يجعلنا نتساءل عن دورها في الوظائف المختلفة وإمكانية استبدال العمال البشر...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>الجيل السادس من الشبكات: ما المتوقع بعد 5G؟</h3>
+        <p>تقنيات الجيل السادس ستغير قواعد الاتصالات، حيث تعد بسرعات خيالية وتغطية عالمية شاملة...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>البلوكتشين: أكثر من مجرد عملات رقمية</h3>
+        <p>تقنية البلوكتشين تُستخدم الآن في الأمان السيبراني، العقود الذكية، والخدمات المصرفية...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>تقنيات الحوسبة السحابية: كيف تغير مستقبل الشركات؟</h3>
+        <p>الحوسبة السحابية توفر حلولًا سريعة وقابلة للتطوير للشركات الناشئة والكبيرة...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>تأثير الذكاء الاصطناعي على الصحافة الرقمية</h3>
+        <p>كيف يؤثر الذكاء الاصطناعي على مستقبل الإعلام الرقمي وأتمتة الأخبار؟...</p>
+    </div>
+
+    <div class="report-article animate-on-scroll">
+        <h3>مستقبل الطاقة المتجددة والتكنولوجيا الذكية</h3>
+        <p>التكنولوجيا المتقدمة تساهم في تحسين كفاءة الطاقة المتجددة والحفاظ على البيئة...</p>
+    </div>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة © 2025</p>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll('.animate-on-scroll');
+    window.addEventListener('scroll', function () {
+        elements.forEach(function (element) {
+            if (element.getBoundingClientRect().top <= window.innerHeight) {
+                element.classList.add('visible');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

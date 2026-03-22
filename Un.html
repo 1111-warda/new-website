@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الرئيسية - أخبار التكنولوجيا والإنترنت</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap');
+
+        body {
+            font-family: "Tajawal", sans-serif;
+            margin: 0;
+            color: #333;
+            background-color: #f7f7f7;
+            overflow-x: hidden;
+        }
+
+        /* شريط الصورة الكبير المتحرك */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .hero img.active {
+            opacity: 1;
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+        }
+
+        .hero-content h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+        }
+
+        /* قائمة التنقل */
+        nav {
+            background-color: #eeeeee;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            transition: background-color 0.3s;
+        }
+
+        nav a {
+            padding: 12px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #ddd;
+        }
+
+        /* الأخبار والتقارير */
+        .news-section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .news-section h2 {
+            font-size: 26px;
+            color: #007bff;
+            margin-bottom: 20px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .news-article {
+            display: flex;
+            flex-direction: row-reverse;
+            background: white;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            align-items: center;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .news-article img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-left: 20px;
+            transition: transform 0.3s;
+        }
+
+        .news-article div {
+            flex: 1;
+        }
+
+        .news-article h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .news-article p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .news-article:hover img {
+            transform: scale(1.1);
+        }
+
+        .read-more {
+            cursor: pointer;
+            color: #007bff;
+            text-decoration: underline;
+        }
+
+        .read-more:hover {
+            color: #0056b3;
+        }
+
+        /* تذييل الصفحة */
+        footer {
+            text-align: center;
+            padding: 12px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* تغير حجم النص عند التوسيع */
+        .expanded {
+            -webkit-line-clamp: unset;
+        }
+/* إضافة حركة عند التمرير */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+<!-- شريط الصورة المتحرك -->
+<div class="hero">
+    <img src="pic/d.jfif" class="active">
+    <img src="pic/dd.jfif">
+    <img src="pic/aa.jfif">
+    <div class="hero-content">
+        <h1>أخبار التكنولوجيا والإنترنت</h1>
+        <p>آخر الأخبار، التحليلات، التقارير والمقالات حول أحدث التقنيات في العالم.</p>
+    </div>
+</div>
+
+<!-- قائمة التنقل -->
+<nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="Un.html">أخبار</a>
+    <a href="s.html">تحليلات وتقارير</a>
+    <a href="games.html">ألعاب</a>
+    <a href="apps.html">تطبيقات</a>
+    <a href="articles.html">مقالات</a>
+    <a href="technologies.html">تقنيات وبرامج</a>
+    <a href="links.html">روابط مفيدة</a>
+    <a href="contact.html">اتصل بنا</a>
+</nav>
+
+<!-- قسم الأخبار -->
+<div class="news-section">
+    <h2 class="animate-on-scroll">📰 أحدث أخبار التكنولوجيا</h2>
+
+    <div class="news-article animate-on-scroll">
+        <div>
+            <h3> الذكاء الاصطناعي يتطور بسرعة مذهلة</h3>
+            <p id="ai-text">شهد العالم قفزات هائلة في مجال الذكاء الاصطناعي، حيث أصبحت الأنظمة الذكية قادرة على تحليل البيانات بسرعة فائقة واتخاذ قرارات دقيقة. هذا التطور السريع يفتح أبوابًا جديدة في مجالات متعددة مثل الرعاية الصحية، والأمن السيبراني، والروبوتات...</p>
+            <span class="read-more" onclick="toggleReadMore('ai-text')">اقرأ المزيد</span>
+        </div>
+        <img src="pic/1.jfif" alt="AI">
+    </div>
+
+    <div class="news-article animate-on-scroll">
+        <div>
+            <h3> الأمن السيبراني: تحديات جديدة مع تزايد الهجمات الإلكترونية</h3>
+            <p id="cybersecurity-text">تزايدت الهجمات الإلكترونية خلال السنوات الأخيرة، مما دفع الشركات إلى تبني استراتيجيات متقدمة لحماية بيانات المستخدمين. ومع ظهور تقنيات مثل الذكاء الاصطناعي والتعلم الآلي، أصبح من الممكن التنبؤ والرد على هذه الهجمات بشكل أسرع وأكثر فعالية...</p>
+            <span class="read-more" onclick="toggleReadMore('cybersecurity-text')">اقرأ المزيد</span>
+        </div>
+        <img src="pic/2.jfif" alt="Cybersecurity">
+    </div>
+
+    <div class="news-article animate-on-scroll">
+        <div>
+            <h3> الهواتف الذكية في 2025: ما الجديد؟</h3>
+            <p id="smartphone-text">مع التطورات السريعة في تكنولوجيا الهواتف الذكية، من المتوقع أن نرى تصميمات جديدة مثل الشاشات القابلة للطي والكاميرات المتطورة. كما سيشهد العام 2025 ظهور تقنيات مثل الشحن السريع للغاية والتواصل عبر شبكات الجيل الخامس...</p>
+            <span class="read-more" onclick="toggleReadMore('smartphone-text')">اقرأ المزيد</span>
+        </div>
+        <img src="pic/4.jfif" alt="Smartphones">
+    </div>
+
+    <div class="news-article animate-on-scroll">
+        <div>
+            <h3> إنترنت الأشياء: ربط العالم بشكل غير مسبوق</h3>
+            <p id="iot-text">أصبح إنترنت الأشياء جزءًا لا يتجزأ من حياتنا اليومية، مما يسمح للأجهزة الذكية بالتفاعل وتبادل البيانات بشكل لحظي. هذه التقنيات تسهم في تحسين كفاءة العمليات في مجالات متعددة مثل المنزل الذكي، النقل، والصحة...</p>
+            <span class="read-more" onclick="toggleReadMore('iot-text')">اقرأ المزيد</span>
+        </div>
+        <img src="pic/3.jfif" alt="IoT">
+    </div>
+</div>
+
+<!-- تذييل الصفحة -->
+<footer>
+    <p>جميع الحقوق محفوظة © 2025</p>
+</footer>
+
+<!-- سكريبت تغيير الصور تلقائياً -->
+<script>
+    let images = document.querySelectorAll('.hero img');
+    let currentIndex = 0;
+function changeImage() {
+        images[currentIndex].classList.remove('active');
+        currentIndex = (currentIndex + 1) % images.length;
+        images[currentIndex].classList.add('active');
+    }
+
+    setInterval(changeImage, 5000);
+
+    function toggleReadMore(id) {
+        var text = document.getElementById(id);
+        if (text.classList.contains("expanded")) {
+            text.classList.remove("expanded");
+        } else {
+            text.classList.add("expanded");
+        }
+    }
+
+    // إضافة حركة عند التمرير
+    const elements = document.querySelectorAll('.animate-on-scroll');
+    window.addEventListener('scroll', function () {
+        elements.forEach(function (element) {
+            const rect = element.getBoundingClientRect();
+            if (rect.top <= window.innerHeight) {
+                element.classList.add('visible');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>التقارير التكنولوجية والإنترنت</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap');
+
+        body {
+            font-family: "Tajawal", sans-serif;
+            margin: 0;
+            color: #fff;
+            background: url('pic/x.jfif') no-repeat center center fixed;
+            background-size: cover;
+            overflow-x: hidden;
+        }
+
+        /* تأثير التظليل على الخلفية */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: -1;
+        }
+
+        /* شريط التنقل */
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            padding: 12px 20px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* العنوان الرئيسي */
+        .header {
+            text-align: center;
+            margin-top: 100px;
+            padding: 20px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 20px;
+        }
+
+        /* قسم التقارير */
+        .reports-section {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .report-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .report-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .report-card h2 {
+            font-size: 24px;
+        }
+
+        .report-card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .read-more {
+            color: #ffcc00;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        /* حركة عند التمرير */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* تذييل الصفحة */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.8);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<!-- شريط التنقل -->
+<nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="Un.html">أخبار</a>
+    <a href="s.html">تحليلات وتقارير</a>
+    <a href="games.html">ألعاب</a>
+    <a href="apps.html">تطبيقات</a>
+    <a href="articles.html">مقالات</a>
+    <a href="technologies.html">تقنيات وبرامج</a>
+    <a href="links.html">روابط مفيدة</a>
+    <a href="contact.html">اتصل بنا</a>
+</nav>
+
+<!-- العنوان الرئيسي -->
+<div class="header">
+    <h1>التقارير التكنولوجية والإنترنت</h1>
+    <p>تحليلات وتقارير متعمقة حول أحدث التقنيات واتجاهات الإنترنت.</p>
+</div>
+
+<!-- قسم التقارير -->
+<div class="reports-section">
+    <div class="report-card animate-on-scroll">
+        <h2>تحليل تأثير الذكاء الاصطناعي على سوق العمل</h2>
+        <p>يشهد العالم تغيرات هائلة بسبب الذكاء الاصطناعي، حيث أصبحت الوظائف تتغير بسرعة مع تطور الأتمتة...</p>
+        <span class="read-more">اقرأ المزيد</span>
+    </div>
+<div class="report-card animate-on-scroll">
+        <h2>كيف تؤثر شبكات الجيل الخامس على الاقتصاد الرقمي؟</h2>
+        <p>مع انتشار شبكات 5G، أصبح بالإمكان توفير إنترنت أسرع وأكثر استقرارًا، مما يعزز مجالات مثل الواقع الافتراضي وإنترنت الأشياء...</p>
+        <span class="read-more">اقرأ المزيد</span>
+    </div>
+
+    <div class="report-card animate-on-scroll">
+        <h2>الأمن السيبراني في عام 2025: التحديات والحلول</h2>
+        <p>تزايدت الهجمات الإلكترونية خلال السنوات الأخيرة، مما دفع الشركات إلى تطوير أنظمة حماية أكثر ذكاءً...</p>
+        <span class="read-more">اقرأ المزيد</span>
+    </div>
+</div>
+
+<!-- تذييل الصفحة -->
+<footer>
+    <p>جميع الحقوق محفوظة © 2025</p>
+</footer>
+
+<!-- سكريبت حركة التمرير -->
+<script>
+    // تفعيل التأثير عند التمرير
+    const elements = document.querySelectorAll('.animate-on-scroll');
+    window.addEventListener('scroll', function () {
+        elements.forEach(function (element) {
+            const rect = element.getBoundingClientRect();
+            if (rect.top <= window.innerHeight - 100) {
+                element.classList.add('visible');
+            }
+        });
+    });
+
+    // تأثير النص عند النقر على "اقرأ المزيد"
+    const readMoreButtons = document.querySelectorAll('.read-more');
+    readMoreButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            alert("سيتم توجيهك إلى التقرير الكامل قريبًا...");
+        });
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>أحدث الألعاب وأدوات الألعاب</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap');
+
+        body {
+            font-family: "Cairo", sans-serif;
+            margin: 0;
+            color: #fff;
+            background: url('pic/15.jfif') no-repeat center center fixed;
+            background-size: cover;
+            overflow-x: hidden;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.7);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .header {
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            animation: fadeInDown 1s ease-in-out;
+        }
+
+        .header p {
+            font-size: 18px;
+            animation: fadeInUp 1s ease-in-out 0.5s;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            width: 100%;
+            z-index: 10;
+        }
+
+        nav a {
+            padding: 12px 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .games-section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .games-section h2 {
+            font-size: 26px;
+            text-align: center;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease-in-out;
+        }
+
+        .game-box {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            animation: slideInLeft 1s ease-in-out;
+        }
+
+        .game-box img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-left: 20px;
+        }
+
+        .game-box div {
+            flex: 1;
+        }
+
+        .game-box h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .game-box p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .tools-section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .news-section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .news-box {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeInUp 1s ease-in-out;
+        }
+
+        footer {
+            text-align: center;
+            padding: 12px;
+            background: rgba(0, 0, 0, 0.85);
+            color: white;
+            margin-top: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+@keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="header">
+    <h1>أحدث الألعاب وأدوات الألعاب</h1>
+    <p>تعرف على أحدث الألعاب، الأدوات، والأخبار في عالم الألعاب.</p>
+</div>
+
+<nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="latest-games.html">أحدث الألعاب</a>
+    <a href="tools.html">أدوات الألعاب</a>
+    <a href="news.html">أخبار الألعاب</a>
+    <a href="contact.html">اتصل بنا</a>
+</nav>
+
+<div class="games-section">
+    <h2> أحدث الألعاب</h2>
+
+    <div class="game-box">
+        <img src="pic/51.jfif" alt="لعبة 1">
+        <div>
+            <h3>GTA 6</h3>
+            <p>اللعبة الأكثر انتظارًا هذا العام، تأتي بعالم مفتوح ضخم ومؤثرات بصرية مذهلة.</p>
+        </div>
+    </div>
+
+    <div class="game-box">
+        <img src="pic/52.jfif" alt="لعبة 2">
+        <div>
+            <h3>Call of Duty 2025</h3>
+            <p>إصدار جديد مليء بالإثارة، مع طور لعب تعاوني وتحسينات كبيرة في الرسوم.</p>
+        </div>
+    </div>
+</div>
+
+<div class="tools-section">
+    <h2> أحدث أدوات الألعاب</h2>
+
+    <div class="news-box">
+        <h3>ذراع تحكم جديد من Sony</h3>
+        <p>تم إطلاق ذراع تحكم جديد بتصميم مبتكر وإمكانيات تخصيص مذهلة.</p>
+    </div>
+
+    <div class="news-box">
+        <h3>شاشة ألعاب 4K بمعدل تحديث 240Hz</h3>
+        <p>أحدث شاشات الألعاب التي تقدم تجربة لعب سلسة بدقة فائقة.</p>
+    </div>
+</div>
+
+<div class="news-section">
+    <h2> أحدث أخبار الألعاب</h2>
+
+    <div class="news-box">
+        <h3>الإعلان عن بطولة كبرى في eSports</h3>
+        <p>ستقام بطولة ضخمة في الرياضات الإلكترونية هذا العام بجوائز تصل إلى ملايين الدولارات.</p>
+    </div>
+
+    <div class="news-box">
+        <h3>لعبة Cyberpunk 2077 تحصل على تحديث ضخم</h3>
+        <p>إصلاحات وتحسينات كبيرة في الأداء، بالإضافة إلى إضافة محتوى جديد.</p>
+    </div>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة © 2025</p>
+</footer>
+
+</body>
+</html>

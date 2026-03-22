@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>اتصل بنا</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+body {
+    font-family: "Tajawal", sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1d2b64, #f8cdda);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+nav {
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* الفورم */
+.container {
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    animation: fadeIn 1s ease;
+}
+
+/* input animation */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-bottom: 2px solid #007bff;
+    transform: scale(1.02);
+}
+
+/* زر */
+button {
+    background: #007bff;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* رسالة النجاح */
+.success {
+    display: none;
+    color: green;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="technologies.html">تقنيات وبرامج</a>
+<a href="links.html">روابط مفيدة</a>
+<a href="contact.html">اتصل بنا</a>
+</nav>
+
+<div class="container">
+
+<h2> تواصل معنا</h2>
+
+<form onsubmit="showMessage(event)">
+<input type="text" placeholder="اسمك" required>
+<input type="email" placeholder="بريدك الإلكتروني" required>
+<textarea placeholder="اكتب رسالتك..." required></textarea>
+
+<button>إرسال</button>
+</form>
+
+<div class="success" id="msg">
+ تم إرسال رسالتك بنجاح!
+</div>
+
+</div>
+
+<script>
+function showMessage(e) {
+    e.preventDefault();
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
